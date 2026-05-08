@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GlyphCount - Character Counter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1 class="logo">SpecialCount</h1>
+            <div class="header-right">
+                <button class="theme-toggle">🌙</button>
+                <button class="settings-btn">⚙️</button>
+            </div>
+        </header>
+
+        <!-- Tabs -->
+        <nav class="tabs">
+            <button class="tab active">Editor</button>
+            <button class="tab">Templates</button>
+            <button class="tab">History</button>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="editor-section">
+                <!-- Precision Editor -->
+                <div class="editor-header">
+                    <span class="editor-icon">✎</span>
+                    <span class="editor-title">Precision Editor</span>
+                    <div class="editor-actions">
+                        <button class="btn-copy">📋 Copy</button>
+                        <button class="btn-clear">🗑️ Clear</button>
+                    </div>
+                </div>
+
+                <!-- Textarea -->
+                <textarea 
+                    class="textarea" 
+                    id="textInput"
+                    placeholder="Start typing or paste your text here for an instant analysis...">
+                </textarea>
+
+                <!-- Reading Time -->
+                <div class="reading-time">
+                    <span class="reading-label">READING TIME</span>
+                    <span class="reading-value">~1 min</span>
+                </div>
+            </div>
+
+            <!-- Stats Section -->
+            <div class="stats-section">
+                <!-- Character Count -->
+                <div class="stat-card">
+                    <div class="stat-label">Characters</div>
+                    <div class="stat-value" id="charCount">0</div>
+                    <div class="stat-sublabel">Including spaces</div>
+                </div>
+            </div>
+
+            <!-- Additional Metrics -->
+            <div class="metrics-section">
+                <div class="metric-item">
+                    <span class="metric-label">Paragraphs</span>
+                    <span class="metric-value" id="paragraphCount">0</span>
+                </div>
+                <div class="metric-item">
+                    <span class="metric-label">Pages</span>
+                    <span class="metric-value" id="pageCount">0</span>
+                </div>
+            </div>
+
+            <!-- Content Density -->
+            <div class="density-card">
+                <div class="density-header">
+                    <h3 class="density-title">Content Density</h3>
+                </div>
+                <p class="density-description">Your text maintains a professional density score. This suggests high readability for technical documentation.</p>
+                <div class="density-section">
+                    <span class="density-label">Optimal Range</span>
+                    <div class="density-bar">
+                        <div class="density-fill" style="width: 82%;"></div>
+                    </div>
+                    <span class="density-percentage">8.2%</span>
+                </div>
+            </div>
+
+            <!-- Analyze Tone & Sentiment -->
+            <div class="sentiment-card">
+                <div class="sentiment-icon">⚡</div>
+                <div class="sentiment-content">
+                    <h3 class="sentiment-title">Analyze Tone & Sentiment</h3>
+                    <p class="sentiment-description">Upgrade to GlyphCount Pro for advanced linguistic analysis and real-time grammar suggestions.</p>
+                </div>
+                <button class="btn-learn-more">Learn More</button>
+            </div>
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2024 GlyphCount. Precision Typography Tools.</p>
+        <div class="footer-links">
+            <a href="#privacy">Privacy Policy</a>
+            <a href="#terms">Terms</a>
+            <a href="#feedback">Feedback</a>
+            <a href="#api">API</a>
+        </div>
+    </footer>
+</body>
+</html>
