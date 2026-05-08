@@ -1,11 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GlyphCount - Character Counter</title>
+    <title>Special - Character Counter</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
     <div class="container">
         <!-- Header -->
@@ -38,11 +40,7 @@
                 </div>
 
                 <!-- Textarea -->
-                <textarea 
-                    class="textarea" 
-                    id="textInput"
-                    placeholder="Start typing or paste your text here for an instant analysis...">
-                </textarea>
+                <textarea class="textarea" id="textInput" oninput="countCharacter()"  placeholder="Start typing or paste your text here for an instant analysis..."></textarea>
 
                 <!-- Reading Time -->
                 <div class="reading-time">
@@ -78,7 +76,8 @@
                 <div class="density-header">
                     <h3 class="density-title">Content Density</h3>
                 </div>
-                <p class="density-description">Your text maintains a professional density score. This suggests high readability for technical documentation.</p>
+                <p class="density-description">Your text maintains a professional density score. This suggests high
+                    readability for technical documentation.</p>
                 <div class="density-section">
                     <span class="density-label">Optimal Range</span>
                     <div class="density-bar">
@@ -93,7 +92,8 @@
                 <div class="sentiment-icon">⚡</div>
                 <div class="sentiment-content">
                     <h3 class="sentiment-title">Analyze Tone & Sentiment</h3>
-                    <p class="sentiment-description">Upgrade to GlyphCount Pro for advanced linguistic analysis and real-time grammar suggestions.</p>
+                    <p class="sentiment-description">Upgrade to GlyphCount Pro for advanced linguistic analysis and
+                        real-time grammar suggestions.</p>
                 </div>
                 <button class="btn-learn-more">Learn More</button>
             </div>
@@ -111,4 +111,6 @@
         </div>
     </footer>
 </body>
+<script src="script.js"></script>
+
 </html>
